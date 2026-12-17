@@ -1,5 +1,5 @@
 # DEVELOPING-AN-ADDRESS-BOOK-ANDROID-APPLICATION
-To design and develop an Address Book Android application using Android Studio
+To design and develop an Address Book Android application using Android Studio.
 
 # AIM
 To design and develop an Address Book Android application using Android Studio that allows users to add, store, view and manage contact details such as name, phone number and email address through a user-friendly graphical interface.
